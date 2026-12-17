@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#17233d"/>
+  <rect x="20" y="20" width="760" height="460" fill="#263858" stroke="#d39b3f" stroke-width="5"/>
+  <circle cx="400" cy="220" r="145" fill="#d6b58a"/>
+  <path d="M270 160 Q280 70 405 72 Q520 78 530 160 Q480 120 400 118 Q325 120 270 160Z" fill="#3a2d23"/>
+  <path d="M250 160 Q390 35 550 160 Q520 205 470 182 Q400 118 300 182Z" fill="#b47a29"/>
+  <ellipse cx="400" cy="58" rx="22" ry="9" fill="#b47a29"/>
+  <ellipse cx="340" cy="215" rx="48" ry="32" fill="#fff" stroke="#25364e" stroke-width="8"/>
+  <ellipse cx="460" cy="215" rx="48" ry="32" fill="#fff" stroke="#25364e" stroke-width="8"/>
+  <line x1="388" y1="215" x2="412" y2="215" stroke="#25364e" stroke-width="9"/>
+  <circle cx="340" cy="215" r="9" fill="#25364e"/>
+  <circle cx="460" cy="215" r="9" fill="#25364e"/>
+  <path d="M400 225 L380 280 L420 282 Z" fill="#b98c65"/>
+  <path d="M340 315 Q400 350 460 315" fill="#7b3f35"/>
+  <path d="M350 300 Q400 330 450 300 Q430 368 400 370 Q370 368 350 300Z" fill="#4b3326"/>
+  <rect x="255" y="385" width="290" height="45" rx="12" fill="#a95f32"/>
+  <path d="M225 405 L575 405" stroke="#d39b3f" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="455" fill="#f1c76d" font-family="serif" font-size="34" text-anchor="middle">MARIAN PAŹDZIOCH — PANORAMA</text>
+</svg>

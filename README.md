@@ -57,6 +57,13 @@ Marian nosi beret, pewnie trzyma imadło i patrzy na wynik z zawodowym sceptycyz
 > kakao, H₂O,  
 > a potem to wszystko grzej.
 
+### Rota Mariana
+
+- Marian z beretem mocno trzyma imadło.
+- Marian przez lejek spokojnie prowadzi olejek.
+- Marian dodaje kakao, sprawdza H₂O i przypomina: ostrożnie.
+- Marian po niedługim czasie podaje wynik: dobrze zrobione.
+
 **Mimika:**
 
 Marian bierze niewidzialne imadło oburącz, mocno zaciska szczęki, marszczy brwi i z nieufnością ogląda terminal. Gdy polecenie przejdzie bez błędu, puszcza ukradkowe oczko i unosi kciuk.
