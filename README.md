@@ -48,6 +48,8 @@ Marian nosi beret, pewnie trzyma imadło i patrzy na wynik z zawodowym sceptycyz
 > Imadło mam — i niech świat się trzyma!
 
 > Olejek, powoli — przez lejek, kakao, H₂O.
+>
+> A potem to wszystko grzej.
 
 **Mimika:**
 
