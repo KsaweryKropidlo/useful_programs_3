@@ -36,3 +36,17 @@ Przed oddaniem porównaj zawartość katalogów z instrukcją. Otwórz gotowe gr
 ## Słowo kluczowe
 
 **Dowożenie** oznacza terminowe i systematyczne oddawanie kompletnych, sprawdzonych prac. Liczą się regularność oraz jakość ukończonych rozwiązań.
+
+## Marian Paździoch, inżynier osiedlowych standardów
+
+W dobrej pracy informatycznej, tak jak w D-4, liczy się nie tylko sam skrypt, ale też to, żeby wszystko było mocno przytrzymane i nie odpadło przy pierwszym uruchomieniu.
+
+Marian nosi beret, pewnie trzyma imadło i patrzy na wynik z zawodowym sceptycyzmem.
+
+**Liryka:**
+
+> Imadło mam — i niech świat się trzyma!
+
+**Mimika:**
+
+Marian bierze niewidzialne imadło oburącz, mocno zaciska szczęki, marszczy brwi i z nieufnością ogląda terminal. Gdy polecenie przejdzie bez błędu, puszcza ukradkowe oczko i unosi kciuk.
