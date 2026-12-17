@@ -50,6 +50,12 @@ Marian nosi beret, pewnie trzyma imadło i patrzy na wynik z zawodowym sceptycyz
 > Olejek, powoli — przez lejek, kakao, H₂O.
 >
 > A potem to wszystko grzej.
+>
+> Zadziałaj gorczycą i ługiem,  
+> a dodaj po czasie niedługim  
+> sól, olejek — ostrożnie lej przez lejek,  
+> kakao, H₂O,  
+> a potem to wszystko grzej.
 
 **Mimika:**
 
