@@ -47,6 +47,8 @@ Marian nosi beret, pewnie trzyma imadło i patrzy na wynik z zawodowym sceptycyz
 
 > Imadło mam — i niech świat się trzyma!
 
+> Olejek, powoli — przez lejek, kakao, H₂O.
+
 **Mimika:**
 
 Marian bierze niewidzialne imadło oburącz, mocno zaciska szczęki, marszczy brwi i z nieufnością ogląda terminal. Gdy polecenie przejdzie bez błędu, puszcza ukradkowe oczko i unosi kciuk.
